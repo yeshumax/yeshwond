@@ -69,7 +69,7 @@ I work across **Full-Stack Development, Software Engineering, AI, and Cybersecur
 | Project | Description | Technologies |
 |---|---|---|
 | 🧾 Tax Management System | Tax administration and management platform | React, Node.js, Express, MySQL |
-| 📚 Digital Library Android App | Digital academic resource management | Flutter, SQLite |
+| 📚 Digital Library Android App | Digital academic resource management | Java,supabase, SQLite |
 | 🔐 Cyber Security Risk Analysis System | Cybersecurity risk assessment and reporting | React, Spring Boot, MongoDB |
 | 🎱 Yeshi Bingo | Desktop bingo application with voice calling | Flutter, Dart, Supabase |
 | 🎭 Theatre Management System | Theatre management and booking application | MERN Stack, TypeScript |
@@ -140,7 +140,7 @@ I work across **Full-Stack Development, Software Engineering, AI, and Cybersecur
   <a href="YOUR_PORTFOLIO_URL">
     <img src="https://img.shields.io/badge/Portfolio-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
-  <a href="lisnworky@gmail.com">
+  <a href="lisanworky@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
