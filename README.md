@@ -91,18 +91,23 @@ I work across **Full-Stack Development, Software Engineering, AI, and Cybersecur
 
 ---
 
-## 📈 Contribution Activity
+[## 📈 Contribution Activity
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=yeshumax&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Activity Graph" />
 </p>
-
+](https://www.linkedin.com/in/yeshwond-lisanwork-430098397/)
 ---
+
 
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/yeshumax/yeshumax/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
+  <img
+    src="https://gitshine.com/card/yeshumax?layout=snake&theme=tokyonight"
+    width="100%"
+    alt="GitHub Contribution Snake"
+  />
 </p>
 
 ---
