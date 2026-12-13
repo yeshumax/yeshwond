@@ -140,9 +140,11 @@ I work across **Full-Stack Development, Software Engineering, AI, and Cybersecur
   <a href="https://portiolios-frontend.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
-  <a href="lisanworky@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+  
+<a href="mailto:lisanworky@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Me"/>
+</a>
+
 </p>
 
 ---
